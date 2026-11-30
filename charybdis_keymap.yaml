@@ -13,7 +13,7 @@ layers:
     - {t: L, h: LGUI}
     - {t: ;, h: LCTRL}
   - [Z, X, C, V, B, N, M, ',', ., /]
-  - [Mouse, LSHFT, Lower, Raise, SPACE]
+  - [LSHFT, Mouse, Lower, Raise, SPACE]
   ARST:
   - [Q, W, F, P, G, J, L, U, Y, ;]
   - - {t: A, h: LCTRL}
@@ -27,7 +27,7 @@ layers:
     - {t: I, h: LGUI}
     - {t: O, h: LCTRL}
   - [Z, X, C, V, B, K, M, ',', ., /]
-  - [Mouse, LSHFT, Lower, Raise, SPACE]
+  - [LSHFT, Mouse, Lower, Raise, SPACE]
   Lower:
   - [GLOBE, HOME, PG UP, PG DN, END, '', '7', '8', '9', BSPC]
   - ['[', ']', '{', '}', 'Gui+[', 'Gui+]', '4', '5', '6', '&td_sqt']
@@ -86,8 +86,8 @@ layers:
     - ''
     - ''
     - ''
-  - - {type: held}
-    - ''
+  - - ''
+    - {type: held}
     - {t: ▽, type: trans}
     - Raise
     - ''
@@ -122,8 +122,8 @@ layers:
     - {t: ▽, type: trans}
     - {t: ▽, type: trans}
     - {t: ▽, type: trans}
-  - - {type: held}
-    - {t: ▽, type: trans}
+  - - {t: ▽, type: trans}
+    - {type: held}
     - {t: ▽, type: trans}
     - {t: ▽, type: trans}
     - {t: ▽, type: trans}
@@ -158,8 +158,8 @@ layers:
     - {t: ▽, type: trans}
     - {t: ▽, type: trans}
     - {t: ▽, type: trans}
-  - - {type: held}
-    - {t: ▽, type: trans}
+  - - {t: ▽, type: trans}
+    - {type: held}
     - {t: ▽, type: trans}
     - {t: ▽, type: trans}
     - {t: ▽, type: trans}
